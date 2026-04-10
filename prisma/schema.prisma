@@ -1,0 +1,15 @@
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Car {
+  id    Int    @id @default(autoincrement())
+  make  String
+  model String
+  year  Int
+}
